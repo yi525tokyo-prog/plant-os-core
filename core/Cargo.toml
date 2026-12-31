@@ -1,0 +1,16 @@
+[package]
+name = "uis_mpc_core"
+version = "0.1.0"
+edition = "2021"
+description = "Universal #![no_std] biophysical MPC & soft-sensing OS kernel for autonomous crop cultivation (Dual-Licensed: AGPL-3.0 / Commercial)"
+license = "AGPL-3.0-only"
+
+[lib]
+name = "uis_mpc_core"
+crate-type = ["rlib", "cdylib", "staticlib"]
+
+[features]
+default = ["std"]
+std = []
+
+[dependencies]
